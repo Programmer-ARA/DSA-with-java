@@ -1,0 +1,3 @@
+--> Literals are the opposite of variable and the values of these doesn't changes.
+--> Identifier is the name given to a variable, class, function etc.
+--> Java is a typed language that means while creating a variable we need to specify the data type.
